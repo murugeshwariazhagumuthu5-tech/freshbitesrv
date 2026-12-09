@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Fresh Bites</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-wrap{max-width:900px;margin:0 auto;padding:65px 22px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.contact-card{background:#fff;border:1px solid #eee6d8;border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.contact-card h2{font-size:1.45rem}
+.contact-item{padding:12px 0;border-bottom:1px solid #eee}
+.contact-item:last-child{border-bottom:0}
+.contact-form{display:grid;gap:14px}
+.contact-form label{font-weight:700}
+.contact-form input,.contact-form textarea{width:100%;padding:13px;border:1px solid #ddd7cc;border-radius:10px;font:inherit}
+.contact-form textarea{min-height:130px;resize:vertical}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+<a class="logo" href="index.html">🥣 Fresh Bites</a>
+<div class="navlinks"><a href="index.html">Home</a><a href="order.html">Order</a><a href="contact.html">Contact</a></div>
+</div></nav>
+
+<main class="contact-wrap">
+<div class="section-head">
+<span class="badge">We'd love to hear from you</span>
+<h1 style="font-size:3rem">Contact Fresh Bites</h1>
+<p class="lead">Have a question about our soup powders or your order? Send us a message.</p>
+</div>
+
+<div class="contact-grid">
+<section class="contact-card">
+<h2>Get in touch</h2>
+<div class="contact-item">📧 <strong>Email</strong><br><span class="note">support@freshbites.com</span></div>
+<div class="contact-item">📞 <strong>Phone</strong><br><span class="note">+91 8108578783</span></div>
+<div class="contact-item">📍 <strong>Location</strong><br><span class="note">2921, BWING, NIRMAL NAGAR SRA CHS, HM RAD, SION KOLIWADA, RAVLICAMP, GREATER MUMBAI WARD-F/S, GREATER MUMBAI, MAHARASHTRA - 400037</span></div>
+</section>
+
+<section class="contact-card">
+<h2>Send a message</h2>
+<form class="contact-form" onsubmit="sendMessage(event)">
+<label for="name">Name</label>
+<input id="name" required placeholder="Your name">
+<label for="email">Email</label>
+<input id="email" type="email" required placeholder="you@example.com">
+<label for="message">Message</label>
+<textarea id="message" required placeholder="How can we help?"></textarea>
+<button class="btn" type="submit">Send message</button>
+</form>
+</section>
+</div>
+</main>
+
+<footer class="footer"><div class="container"><strong>🥣 Fresh Bites</strong><p>Pure • Natural • Wholesome</p></div></footer>
+<script>
+function sendMessage(e){
+ e.preventDefault();
+ alert("Thank you! Your message has been received in this demo.");
+ e.target.reset();
+}
+</script>
+</body></html>
